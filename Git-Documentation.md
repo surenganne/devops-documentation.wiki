@@ -1,4 +1,4 @@
-## learning git using a command line.
+## git using a command line.
 
 ### Create 3 users git, tom & jerry on the same ec2-instance
 
