@@ -111,7 +111,6 @@ tom@ip-172-31-6-47:~/my-retail-project$ git add META-INF bin build.properties pl
 In order to check the status of the code, we can simply run ``` git status ```. Look at the below outpu:
 
 ```
-
 tom@ip-172-31-6-47:~/my-retail-project$ git status
 On branch master
 
@@ -167,7 +166,7 @@ So, all the files under ``` /home/tom/my-retail-project/ ``` are now added to st
 git commit -m "Add your comment before committing"
 ```
 
-example:
+output:
 ```
 tom@ip-172-31-6-47:~/my-retail-project$ git commit -m "This is my first commit"
 [master (root-commit) bd4a96e] This is my first commit
@@ -217,7 +216,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 When you run ``` git status -s ```, We still see two more files aren't committed.
 
-example:
+output:
 ```
 tom@ip-172-31-6-47:~/my-retail-project$ git status -s
 ?? .classpath
@@ -229,4 +228,17 @@ Reason: When we committed initially, we ignored to commit the hidden files. Any 
 
 Note: So far, all these commits are done only in the **local** repository and not the **remote** repository.
 
-
+Committing:
+```
+tom@ip-172-31-6-47:~/my-retail-project$ git add .classpath .project 
+tom@ip-172-31-6-47:~/my-retail-project$ git status -s
+A  .classpath
+A  .project
+tom@ip-172-31-6-47:~/my-retail-project$ git commit -m "Committing the missing files"
+[master 1d4eeb8] Committing the missing files
+ 2 files changed, 41 insertions(+)
+ create mode 100644 .classpath
+ create mode 100644 .project
+tom@ip-172-31-6-47:~/my-retail-project$ git status -s
+tom@ip-172-31-6-47:~/my-retail-project$ 
+```
