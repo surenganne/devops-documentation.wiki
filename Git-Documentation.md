@@ -88,3 +88,6 @@ For our understanding, ``` /home/git/retail-project/ ``` will be our remote repo
 User tom has created a local repository (refer to **example1**) ``` /home/tom/my-retail-project/.git/ ``` and this is where he will be performing all code changes and committing, pushing, pulling or merging from or to **branches**.
 
 
+### Download a sample code to tom's local repository and let's learn some git commands.
+
+``` wget "https://www.knime.com/sites/default/files/org.knime.example.zip" ```
