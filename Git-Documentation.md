@@ -41,8 +41,9 @@ A software repository or a **repo** is usually used to store artifacts, or to mi
 Git has two sorts of repositories: one called **local**, another called **remote**. ... Git local repository is the one on which we will make local changes, typically this local repository is on our computer. Git remote repository is the one of the server that all team members use to exchange their changes. In most cases, such a remote repository is stored on a code hosting service like **GitHub** or on an **internal server**
 
 ### How to create a repository?
+``` git init ``` is the command to create a repository
 
-``` git --bare init ``` is the command to create a repository
+``` git --bare init ``` is used to make your current directory as a git repository
 
 example:
 ```
