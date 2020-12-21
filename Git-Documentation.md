@@ -34,6 +34,13 @@ example: ``` /home/tom ```
 
 ``` logout ``` will let you logout from the current user and take back to where you logged in from.
 
+Let's understand about repository before creating a remote or local repositories.
 
+### What is a repository?
+A software repository or a **repo** is usually used to store artifacts, or to mirror external repositories which may be inaccessible due to security restrictions. Such repositories may provide additional functionality, like access control, versioning, security checks for uploaded software.
+
+
+
+### How to create a remote repository?
 
 
