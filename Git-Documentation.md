@@ -167,6 +167,7 @@ So, all the files under ``` /home/tom/my-retail-project/ ``` are now added to st
 git commit -m "Add your comment before committing"
 ```
 
+example:
 ```
 tom@ip-172-31-6-47:~/my-retail-project$ git commit -m "This is my first commit"
 [master (root-commit) bd4a96e] This is my first commit
