@@ -10,6 +10,7 @@ Need to login as a root user using ``` sudo su - ```. By doing this, the install
 apt-get install git
 ```
 
+In some cases, git is installed by default on the instance.
 
 ### Create 3 users git, tom & jerry on the same ec2-instance
 
