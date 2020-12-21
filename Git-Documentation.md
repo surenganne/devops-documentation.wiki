@@ -163,8 +163,14 @@ So, all the files under ``` /home/tom/my-retail-project/ ``` are now added to st
 
 ### How to commit the changes?
 ```
+git commit
+```
+is the actual command.
+
+```
 git commit -m "Add your comment before committing"
 ```
+-m will let us add the comment
 
 output:
 ```
