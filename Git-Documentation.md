@@ -46,7 +46,7 @@ Git has two sorts of repositories: one called **local**, another called **remote
 
 example:
 ```
-su - git
+git@ip-172-31-6-47:~$ su - git
 git@ip-172-31-6-47:~$ whoami
 git
 git@ip-172-31-6-47:~$ ls
@@ -54,5 +54,8 @@ git@ip-172-31-6-47:~$ mkdir retail-project
 git@ip-172-31-6-47:~$ cd retail-project/
 git@ip-172-31-6-47:~/retail-project$ git --bare init
 Initialized empty Git repository in /home/git/retail-project/
+git@ip-172-31-6-47:~/retail-project$ ls
+HEAD  branches  config  description  hooks  info  objects  refs
 git@ip-172-31-6-47:~/retail-project$ 
+
 ```
