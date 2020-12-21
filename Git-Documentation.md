@@ -12,6 +12,17 @@ apt-get install git
 
 In some cases, git is installed by default on the instance.
 
+example:
+```
+
+root@ip-172-31-6-47:~# apt-get install git
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+git is already the newest version (1:2.17.1-1ubuntu0.7).
+0 upgraded, 0 newly installed, 0 to remove and 22 not upgraded.
+```
+
 ### Create 3 users git, tom & jerry on the same ec2-instance
 
 ```
