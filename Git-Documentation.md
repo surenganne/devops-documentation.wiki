@@ -28,8 +28,12 @@ example: ``` /home/tom ```
 
 ``` useradd -s /bin/bash ``` will let the user use the shell ``` /bin/bash ``` to execute the commands. We also have more options like ``` /bin/ksh ```, ``` /bin/sh ``` etc.,
 
-### How to login as ``` git ```, ``` tom ```, ``` jerry ```?
+### How linux users will login & logout?
 
-``` su - git ```
+``` su - git ``` is used to login as ``` git ``` user. Once you login, type ``` whoami ``` to check who you logged in as.
+
+``` logout ``` will let you logout from the current user and take back to where you logged in from.
+
+
 
 
