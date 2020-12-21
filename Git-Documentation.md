@@ -226,7 +226,7 @@ tom@ip-172-31-6-47:~/my-retail-project$
 
 Reason: When we committed initially, we ignored to commit the hidden files. Any file or directory that starts with **.** is considered as hidden file. Let's now commit these two files as well.
 
-Note: So far, all these commits are done only in the **local** repository and not the **remote** repository.
+**Note**: So far, all these commits are done only in the **local** repository and not the **remote** repository.
 
 Committing:
 ```
