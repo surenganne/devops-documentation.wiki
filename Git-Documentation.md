@@ -34,13 +34,24 @@ example: ``` /home/tom ```
 
 ``` logout ``` will let you logout from the current user and take back to where you logged in from.
 
-Let's understand about repository before creating a remote or local repositories.
 ### What is a **repository**?
 A software repository or a **repo** is usually used to store artifacts, or to mirror external repositories which may be inaccessible due to security restrictions. Such repositories may provide additional functionality, like access control, versioning, security checks for uploaded software.
 
 ### What is **local** and **remote** repository in Git?
 Git has two sorts of repositories: one called **local**, another called **remote**. ... Git local repository is the one on which we will make local changes, typically this local repository is on our computer. Git remote repository is the one of the server that all team members use to exchange their changes. In most cases, such a remote repository is stored on a code hosting service like **GitHub** or on an **internal server**
 
-### How to create a remote repository?
+### How to create a repository?
 
+``` git --bare init ``` is the command to create a repository
 
+```
+su - git
+git@ip-172-31-6-47:~$ whoami
+git
+git@ip-172-31-6-47:~$ ls
+git@ip-172-31-6-47:~$ mkdir retail-project
+git@ip-172-31-6-47:~$ cd retail-project/
+git@ip-172-31-6-47:~/retail-project$ git --bare init
+Initialized empty Git repository in /home/git/retail-project/
+git@ip-172-31-6-47:~/retail-project$ 
+```
