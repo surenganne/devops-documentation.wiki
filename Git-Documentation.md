@@ -63,7 +63,7 @@ git
 git@ip-172-31-6-47:~$ ls
 git@ip-172-31-6-47:~$ mkdir retail-project
 git@ip-172-31-6-47:~$ cd retail-project/
-git@ip-172-31-6-47:~/retail-project$ **git --bare init**
+git@ip-172-31-6-47:~/retail-project$ git --bare init
 Initialized empty Git repository in /home/git/retail-project/
 git@ip-172-31-6-47:~/retail-project$ ls
 HEAD  branches  config  description  hooks  info  objects  refs
@@ -77,7 +77,7 @@ tom@ip-172-31-6-47:~$ mkdir my-retail-project
 tom@ip-172-31-6-47:~$ cd my-retail-project/
 tom@ip-172-31-6-47:~/my-retail-project$ pwd
 /home/tom/my-retail-project
-tom@ip-172-31-6-47:~/my-retail-project$ **git init**
+tom@ip-172-31-6-47:~/my-retail-project$ git init
 Initialized empty Git repository in /home/tom/my-retail-project/.git/
 tom@ip-172-31-6-47:~/my-retail-project$ ls -a
 .  ..  .git
