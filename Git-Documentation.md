@@ -323,9 +323,10 @@ Date:   Mon Dec 21 06:45:10 2020 +0000
 
 output:
 ```
-tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git show 52d191d369970bc1a4a662e95612fb10069bea7d
+
+tom@ip-172-31-6-47:~/my-retail-project$ git show 52d191d369970bc1a4a662e95612fb10069bea7d
 commit 52d191d369970bc1a4a662e95612fb10069bea7d (HEAD -> master)
-Author: John Doe <john.doe@example.com>
+Author: Surendra Ganne <surendra.ganne@gmail.com>
 Date:   Mon Dec 21 07:39:17 2020 +0000
 
     Changed the support email id
@@ -369,5 +370,4 @@ index ad21280..0ec1cba 100644
   * ---------------------------------------------------------------------
   */
  package org.knime.example;
-tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ 
 ```
