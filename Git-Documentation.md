@@ -28,6 +28,8 @@ example: ``` /home/tom ```
 
 ``` useradd -s /bin/bash ``` will let the user use the shell ``` /bin/bash ``` to execute the commands. We also have more options like ``` /bin/ksh ```, ``` /bin/sh ``` etc.,
 
+### How to login as ``` git ```, ``` tom ```, ``` jerry ```?
 
+``` su - git ```
 
 
