@@ -68,5 +68,7 @@ Initialized empty Git repository in /home/git/retail-project/
 git@ip-172-31-6-47:~/retail-project$ ls
 HEAD  branches  config  description  hooks  info  objects  refs
 git@ip-172-31-6-47:~/retail-project$ 
-
 ```
+
+For our understanding, ``` /home/git/retail-project/ ``` will be our remote repository where **tom** & **jerry** will be committing & pushing the final code from their local repositories.
+
