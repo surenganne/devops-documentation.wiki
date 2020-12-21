@@ -310,3 +310,58 @@ Date:   Mon Dec 21 06:45:10 2020 +0000
 
     This is my first commit
 ```
+
+### How to check the changes in commits?
+
+``` git show <commit id> ```
+
+output:
+```
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git show 52d191d369970bc1a4a662e95612fb10069bea7d
+commit 52d191d369970bc1a4a662e95612fb10069bea7d (HEAD -> master)
+Author: John Doe <john.doe@example.com>
+Date:   Mon Dec 21 07:39:17 2020 +0000
+
+    Changed the support email id
+
+diff --git a/src/org/knime/example/NumericBin.java b/src/org/knime/example/NumericBin.java
+index 1f2d1ca..7637347 100644
+--- a/src/org/knime/example/NumericBin.java
++++ b/src/org/knime/example/NumericBin.java
+@@ -14,7 +14,7 @@
+  *
+  * If you have any questions please contact the copyright holder:
+  * website: www.knime.com
+- * email: contact@knime.com
++ * email: support@knime.com^M
+  * ---------------------------------------------------------------------
+  */
+ package org.knime.example;
+diff --git a/src/org/knime/example/NumericBinnerNodeDialog.java b/src/org/knime/example/NumericBinnerNodeDialog.java
+index 9716bba..1ef1f30 100644
+--- a/src/org/knime/example/NumericBinnerNodeDialog.java
++++ b/src/org/knime/example/NumericBinnerNodeDialog.java
+@@ -14,7 +14,7 @@
+  *
+  * If you have any questions please contact the copyright holder:
+  * website: www.knime.com
+- * email: contact@knime.com
++ * email: support@knime.com
+  * ---------------------------------------------------------------------
+  */
+ package org.knime.example;
+diff --git a/src/org/knime/example/NumericBinnerNodeModel.java b/src/org/knime/example/NumericBinnerNodeModel.java
+index ad21280..0ec1cba 100644
+--- a/src/org/knime/example/NumericBinnerNodeModel.java
++++ b/src/org/knime/example/NumericBinnerNodeModel.java
+@@ -14,7 +14,7 @@
+  *
+  * If you have any questions please contact the copyright holder:
+  * website: www.knime.com
+- * email: contact@knime.com
++ * email: support@knime.com
+  * ---------------------------------------------------------------------
+  */
+ package org.knime.example;
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ 
+```
