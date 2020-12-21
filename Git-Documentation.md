@@ -51,9 +51,9 @@ A software repository or a **repo** is usually used to store artifacts, or to mi
 Git has two sorts of repositories: one called **local**, another called **remote**. ... Git local repository is the one on which we will make local changes, typically this local repository is on our computer. Git remote repository is the one of the server that all team members use to exchange their changes. In most cases, such a remote repository is stored on a code hosting service like **GitHub** or on an **internal server**
 
 ### How to create a repository?
-``` git init ``` is the command to create a repository
+``` git init ``` is the command to create a repository (refer to **example1**)
 
-``` git --bare init ``` is used to make your current directory as a git repository
+``` git --bare init ``` is used to make your current directory as a git repository (refer to **example**)
 
 example:
 ```
@@ -69,6 +69,22 @@ git@ip-172-31-6-47:~/retail-project$ ls
 HEAD  branches  config  description  hooks  info  objects  refs
 git@ip-172-31-6-47:~/retail-project$ 
 ```
+example1:
+
+```
+root@ip-172-31-6-47:~# su - tom
+tom@ip-172-31-6-47:~$ mkdir my-retail-project
+tom@ip-172-31-6-47:~$ cd my-retail-project/
+tom@ip-172-31-6-47:~/my-retail-project$ pwd
+/home/tom/my-retail-project
+tom@ip-172-31-6-47:~/my-retail-project$ git init
+Initialized empty Git repository in /home/tom/my-retail-project/.git/
+tom@ip-172-31-6-47:~/my-retail-project$ ls -a
+.  ..  .git
+```
 
 For our understanding, ``` /home/git/retail-project/ ``` will be our remote repository where **tom** & **jerry** will be committing & pushing the final code from their local repositories.
+
+User tom has created a local repository (refer to **example1**) ``` /home/tom/my-retail-project/.git/ ``` and this is where he will be performing all code changes and committing, pushing, pulling or merging from or to **branches**.
+
 
