@@ -99,3 +99,11 @@ git should know who you are when committing. Usually administrators add the user
 git config --global user.email "john.doe@example.com"
 git config --global user.name "John Doe"
 ``` 
+
+Also before committing, We need to add the code to staging. To **add** the code to the staging, 
+
+```
+tom@ip-172-31-6-47:~/my-retail-project$ ls
+META-INF  bin  build.properties  plugin.xml  src
+tom@ip-172-31-6-47:~/my-retail-project$ git add META-INF bin build.properties plugin.xml src
+```
