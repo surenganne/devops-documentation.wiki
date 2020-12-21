@@ -20,5 +20,9 @@ useradd -m -s /bin/bash tom
 useradd -m -s /bin/bash jerry
 ```
 
+Let's also understand about ``` -m & -s ``` options.
+
+``` useradd -m ``` will create a home directory for the user.
+``` useradd -s /bin/bash ``` will let the user use the shell ``` /bin/bash ```. We also have more options like ``` ksh ```, ``` sh ``` etc.,
 
 
