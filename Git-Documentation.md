@@ -252,13 +252,13 @@ output:
 ```
 tom@ip-172-31-6-47:~/my-retail-project$ git log
 commit 1d4eeb868ec7af6e3dfc350ff22ad9d27d9a6d31 (HEAD -> master)
-Author: Surendra Ganne <surendra.ganne@gmail.com>
+Author: John Doe <john.doe@example.com>
 Date:   Mon Dec 21 07:16:13 2020 +0000
 
     Committing the missing files
 
 commit bd4a96e8cfdbfecc1b844270eee1e441335c8d5e
-Author: Surendra Ganne <surendra.ganne@gmail.com>
+Author: John Doe <john.doe@example.com>
 Date:   Mon Dec 21 06:45:10 2020 +0000
 
     This is my first commit
