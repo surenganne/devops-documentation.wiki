@@ -14,7 +14,6 @@ In some cases, git is installed by default on the instance.
 
 example:
 ```
-
 root@ip-172-31-6-47:~# apt-get install git
 Reading package lists... Done
 Building dependency tree       
