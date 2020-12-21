@@ -107,3 +107,109 @@ tom@ip-172-31-6-47:~/my-retail-project$ ls
 META-INF  bin  build.properties  plugin.xml  src
 tom@ip-172-31-6-47:~/my-retail-project$ git add META-INF bin build.properties plugin.xml src
 ```
+
+In order to check the status of the code, we can simply run ``` git status ```. Look at the below outpu:
+
+```
+
+tom@ip-172-31-6-47:~/my-retail-project$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+
+	new file:   META-INF/MANIFEST.MF
+	new file:   bin/org/knime/example/NumericBin.class
+	new file:   bin/org/knime/example/NumericBinModel$Interval.class
+	new file:   bin/org/knime/example/NumericBinModel.class
+	new file:   bin/org/knime/example/NumericBinnerCellFactory.class
+	new file:   bin/org/knime/example/NumericBinnerNodeDialog.class
+	new file:   bin/org/knime/example/NumericBinnerNodeFactory.class
+	new file:   bin/org/knime/example/NumericBinnerNodeFactory.xml
+	new file:   bin/org/knime/example/NumericBinnerNodeModel.class
+	new file:   bin/org/knime/example/NumericBinnerNodePlugin.class
+	new file:   bin/org/knime/example/NumericBinnerNodeView$1.class
+	new file:   bin/org/knime/example/NumericBinnerNodeView$2.class
+	new file:   bin/org/knime/example/NumericBinnerNodeView$3.class
+	new file:   bin/org/knime/example/NumericBinnerNodeView$4.class
+	new file:   bin/org/knime/example/NumericBinnerNodeView.class
+	new file:   bin/org/knime/example/NumericBinnerViewPanel.class
+	new file:   bin/org/knime/example/default.png
+	new file:   bin/org/knime/example/package.html
+	new file:   build.properties
+	new file:   plugin.xml
+	new file:   src/org/knime/example/NumericBin.java
+	new file:   src/org/knime/example/NumericBinModel.java
+	new file:   src/org/knime/example/NumericBinnerCellFactory.java
+	new file:   src/org/knime/example/NumericBinnerNodeDialog.java
+	new file:   src/org/knime/example/NumericBinnerNodeFactory.java
+	new file:   src/org/knime/example/NumericBinnerNodeFactory.xml
+	new file:   src/org/knime/example/NumericBinnerNodeModel.java
+	new file:   src/org/knime/example/NumericBinnerNodePlugin.java
+	new file:   src/org/knime/example/NumericBinnerNodeView.java
+	new file:   src/org/knime/example/NumericBinnerViewPanel.java
+	new file:   src/org/knime/example/default.png
+	new file:   src/org/knime/example/package.html
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	.classpath
+	.project
+```
+
+So, all the files under ``` /home/tom/my-retail-project/ ``` are now added to staging area except ```.classpath``` & ```.project```. We will look at little later.
+
+### How to commit the changes?
+```
+git commit -m "Add your comment before committing"
+```
+
+```
+tom@ip-172-31-6-47:~/my-retail-project$ git commit -m "This is my first commit"
+[master (root-commit) bd4a96e] This is my first commit
+ 32 files changed, 1433 insertions(+)
+ create mode 100644 META-INF/MANIFEST.MF
+ create mode 100644 bin/org/knime/example/NumericBin.class
+ create mode 100644 bin/org/knime/example/NumericBinModel$Interval.class
+ create mode 100644 bin/org/knime/example/NumericBinModel.class
+ create mode 100644 bin/org/knime/example/NumericBinnerCellFactory.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeDialog.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeFactory.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeFactory.xml
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeModel.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodePlugin.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeView$1.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeView$2.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeView$3.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeView$4.class
+ create mode 100644 bin/org/knime/example/NumericBinnerNodeView.class
+ create mode 100644 bin/org/knime/example/NumericBinnerViewPanel.class
+ create mode 100644 bin/org/knime/example/default.png
+ create mode 100644 bin/org/knime/example/package.html
+ create mode 100644 build.properties
+ create mode 100644 plugin.xml
+ create mode 100644 src/org/knime/example/NumericBin.java
+ create mode 100644 src/org/knime/example/NumericBinModel.java
+ create mode 100644 src/org/knime/example/NumericBinnerCellFactory.java
+ create mode 100644 src/org/knime/example/NumericBinnerNodeDialog.java
+ create mode 100644 src/org/knime/example/NumericBinnerNodeFactory.java
+ create mode 100644 src/org/knime/example/NumericBinnerNodeFactory.xml
+ create mode 100644 src/org/knime/example/NumericBinnerNodeModel.java
+ create mode 100644 src/org/knime/example/NumericBinnerNodePlugin.java
+ create mode 100644 src/org/knime/example/NumericBinnerNodeView.java
+ create mode 100644 src/org/knime/example/NumericBinnerViewPanel.java
+ create mode 100644 src/org/knime/example/default.png
+ create mode 100644 src/org/knime/example/package.html
+tom@ip-172-31-6-47:~/my-retail-project$ git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	.classpath
+	.project
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
