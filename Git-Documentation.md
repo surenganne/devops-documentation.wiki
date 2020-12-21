@@ -91,3 +91,11 @@ User tom has created a local repository (refer to **example1**) ``` /home/tom/my
 ### Download a sample code to tom's local repository and let's learn some git commands.
 
 ``` wget "https://www.knime.com/sites/default/files/org.knime.example.zip" ```
+
+### Pre-requisites to commit:
+git should know who you are when committing. Usually administrators add the users as members to a specific repositories in organizations.
+
+``` 
+git config --global user.email "john.doe@example.com"
+git config --global user.name "John Doe"
+``` 
