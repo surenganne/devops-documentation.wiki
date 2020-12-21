@@ -44,6 +44,7 @@ Git has two sorts of repositories: one called **local**, another called **remote
 
 ``` git --bare init ``` is the command to create a repository
 
+example:
 ```
 su - git
 git@ip-172-31-6-47:~$ whoami
