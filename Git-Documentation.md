@@ -26,7 +26,7 @@ Let's also understand about ``` -m & -s ``` options.
 
 example: ``` /home/tom ```
 
-``` useradd -s /bin/bash ``` will let the user use the shell ``` /bin/bash ``` to execute the commands. We also have more options like ``` ksh ```, ``` sh ``` etc.,
+``` useradd -s /bin/bash ``` will let the user use the shell ``` /bin/bash ``` to execute the commands. We also have more options like ``` /bin/ksh ```, ``` /bin/sh ``` etc.,
 
 
 
