@@ -264,3 +264,49 @@ Date:   Mon Dec 21 06:45:10 2020 +0000
     This is my first commit
 tom@ip-172-31-6-47:~/my-retail-project$ 
 ```
+
+### Made some changes to the code and committed.
+output:
+```
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+	modified:   NumericBin.java
+	modified:   NumericBinnerNodeDialog.java
+	modified:   NumericBinnerNodeModel.java
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git status -s
+ M NumericBin.java
+ M NumericBinnerNodeDialog.java
+ M NumericBinnerNodeModel.java
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git add .
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git status -s
+M  NumericBin.java
+M  NumericBinnerNodeDialog.java
+M  NumericBinnerNodeModel.java
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git commit -m "Changed the support email id"
+[master 52d191d] Changed the support email id
+ 3 files changed, 3 insertions(+), 3 deletions(-)
+tom@ip-172-31-6-47:~/my-retail-project/src/org/knime/example$ git log
+commit 52d191d369970bc1a4a662e95612fb10069bea7d (HEAD -> master)
+Author: Surendra Ganne <surendra.ganne@gmail.com>
+Date:   Mon Dec 21 07:39:17 2020 +0000
+
+    Changed the support email id
+
+commit 1d4eeb868ec7af6e3dfc350ff22ad9d27d9a6d31
+Author: Surendra Ganne <surendra.ganne@gmail.com>
+Date:   Mon Dec 21 07:16:13 2020 +0000
+
+    Committing the missing files
+
+commit bd4a96e8cfdbfecc1b844270eee1e441335c8d5e
+Author: Surendra Ganne <surendra.ganne@gmail.com>
+Date:   Mon Dec 21 06:45:10 2020 +0000
+
+    This is my first commit
+```
