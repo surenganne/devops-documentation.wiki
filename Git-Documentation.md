@@ -214,3 +214,19 @@ Untracked files:
 
 nothing added to commit but untracked files present (use "git add" to track)
 ```
+
+When you run ``` git status -s ```, We still see two more files aren't committed.
+
+example:
+```
+tom@ip-172-31-6-47:~/my-retail-project$ git status -s
+?? .classpath
+?? .project
+tom@ip-172-31-6-47:~/my-retail-project$ 
+```
+
+Reason: When we committed initially, we ignored to commit the hidden files. Any file or directory that starts with **.** is considered as hidden file. Let's now commit these two files as well.
+
+Note: So far, all these commits are done only in the **local** repository and not the **remote** repository.
+
+
